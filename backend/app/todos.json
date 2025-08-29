@@ -1,0 +1,30 @@
+[
+  {
+    "title": "learn mongo",
+    "completed": false,
+    "description": "",
+    "favorite": false,
+    "id": 1
+  },
+  {
+    "title": "learn english",
+    "completed": false,
+    "description": "C1 Advanced",
+    "favorite": false,
+    "id": 2
+  },
+  {
+    "title": "learn spanish",
+    "completed": true,
+    "description": "",
+    "favorite": false,
+    "id": 4
+  },
+  {
+    "title": "do the technical test",
+    "completed": true,
+    "description": "before saturday",
+    "favorite": true,
+    "id": 5
+  }
+]
